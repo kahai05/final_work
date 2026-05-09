@@ -1,0 +1,29 @@
+==================================================
+纽约市出租车数据质量报告
+==================================================
+
+数据总行数: 3066766
+数据总列数: 19
+内存占用: 447.78 MB
+
+缺失值统计:
+  passenger_count: 71743 (2.34%)
+  RatecodeID: 71743 (2.34%)
+  store_and_fwd_flag: 71743 (2.34%)
+  congestion_surcharge: 71743 (2.34%)
+  airport_fee: 71743 (2.34%)
+
+异常值统计:
+  passenger_count: 733623 (23.92%)
+  trip_distance: 390244 (12.72%)
+  RatecodeID: 155718 (5.08%)
+  payment_type: 655304 (21.37%)
+  fare_amount: 325228 (10.60%)
+  extra: 44706 (1.46%)
+  mta_tax: 48704 (1.59%)
+  tip_amount: 221257 (7.21%)
+  tolls_amount: 226459 (7.38%)
+  improvement_surcharge: 31395 (1.02%)
+  total_amount: 371616 (12.12%)
+  congestion_surcharge: 250755 (8.18%)
+  airport_fee: 264567 (8.63%)
